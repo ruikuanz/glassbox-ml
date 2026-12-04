@@ -1,0 +1,6 @@
+# on sherlock install with: pip install --only-binary=:all: -r requirements.txt
+# sherlock's linux is too old for the newest numpy wheels, and compiling numpy there fails (assembler error "no such instruction: endbr64");
+# --only-binary makes pip pick the newest versions that ship a prebuilt wheel for it instead (numpy 2.2.6, rasterio 1.4.3; tests pass on both)
+numpy>=2.0
+rasterio>=1.4
+matplotlib>=3.8
